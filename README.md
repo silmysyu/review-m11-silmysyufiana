@@ -1,5 +1,4 @@
-# Review Paper dan GitHub: Deteksi Penyakit Tanaman dari Foto Daun
-
+# Review Paper dan GitHub: Review Prediksi Risiko Putus Sekolah pada Siswa Sekolah Menengah Atas Menggunakan Machine Learning
 
 **Nama:** Silmy Syufiana
 **NPM:** 1052600070 
